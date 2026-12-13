@@ -1,6 +1,6 @@
 # Compatibility
 
-| Component | 3.4.0 Beta target |
+| Component | 3.4.1 Beta target |
 | --- | --- |
 | Windows | Windows 11 x64 and Windows 10 22H2 x64 with its Windows .NET Framework 4.8 runtime |
 | Spotify | Standalone per-user Spotify Desktop 1.3.13.2972 |

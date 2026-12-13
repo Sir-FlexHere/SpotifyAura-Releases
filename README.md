@@ -2,9 +2,9 @@
 
 Animated scenes, album colors, and a native Windows manager for Spotify Desktop.
 
-**3.4.0 Beta · Windows x64 · approximately 2.3 MiB**
+**3.4.1 Beta · Windows x64 · approximately 2.3 MiB**
 
-### [Download for Windows](https://github.com/Sir-FlexHere/SpotifyAura-Releases/releases/download/v3.4.0/SpotifyAura-Setup-x64.exe)
+### [Download for Windows](https://github.com/Sir-FlexHere/SpotifyAura-Releases/releases/download/v3.4.1/SpotifyAura-Setup-x64.exe)
 
 [All public releases](https://github.com/Sir-FlexHere/SpotifyAura-Releases/releases) · [Installation](INSTALLATION.md) · [Compatibility](COMPATIBILITY.md) · [Release notes](CHANGELOG.md)
 

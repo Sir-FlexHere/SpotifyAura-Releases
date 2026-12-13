@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.4.1 Beta
+
+- Fixed TLS negotiation for public update checks and isolated the Windows PowerShell module path for reliable uninstall.
+
 ## 3.4.0 Beta
 
 - Added public Windows downloads and approved updates through separate Stable and Beta channels.
